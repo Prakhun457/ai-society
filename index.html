@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="สื่อการเรียนรู้เรื่องกฎหมายและจริยธรรมของปัญญาประดิษฐ์ สำหรับนักเรียน">
+<title>AI & Society | กฎหมายและจริยธรรมของ AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#243029;--muted:#5d6962;--green:#1c6a50;--line:#d8ddd6;--soft:#f0f3ee;--hl:#ffe98a;--note:#fff3d6;--serif:"Noto Serif Thai","Noto Serif",Georgia,serif;--sans:"Sarabun","Noto Sans Thai",Tahoma,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:1.08rem/1.85 var(--sans)}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line)}
+.nav{max-width:1040px;margin:auto;padding:10px 22px;display:flex;gap:20px;align-items:center;justify-content:space-between}
+.brand{font:700 1.1rem var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{font-size:.92rem;color:var(--muted);text-decoration:none;padding:5px 9px;white-space:nowrap;border-radius:4px}
+.links a:hover{color:var(--green);background:var(--soft)}
+h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
+.hero{padding:64px 0 36px}
+.hero h1{font-size:clamp(2.1rem,6vw,3.5rem);max-width:15em}
+.hero .sub{font-size:1.2rem;margin:18px 0 6px;max-width:34em}
+.hero .tiny{color:var(--muted);font-size:.95rem;margin:0}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:9px 18px;border-radius:6px;margin:18px 10px 0 0}
+.btn.ghost{background:none;color:var(--green);padding-left:0}
+.btn.off{background:#c9d0c8;color:#4b554f;cursor:not-allowed}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.55rem,3.2vw,2.1rem);margin-bottom:14px}
+h3{font-size:1.12rem;margin-bottom:4px}
+p{margin:0 0 14px;max-width:40rem}
+mark{background:linear-gradient(transparent 52%,var(--hl) 52%);color:inherit}
+sup a{text-decoration:none;font-size:.8rem;padding:0 1px}
+.note{background:var(--note);border-left:4px solid #c98a1b;padding:12px 16px;margin:20px 0;max-width:40rem;border-radius:0 6px 6px 0}
+.tip{background:var(--soft);border-left:4px solid var(--green);padding:12px 16px;margin:20px 0;max-width:40rem;border-radius:0 6px 6px 0}
+.row{display:grid;grid-template-columns:230px 1fr;gap:6px 28px;padding:18px 0;border-top:1px dotted var(--line)}
+.row:first-of-type{border-top:0}
+.row p{margin-bottom:8px}
+.row .t{font:600 1rem/1.5 var(--serif)}
+dl{margin:0}dt{font-weight:600;margin-top:14px}dd{margin:0;max-width:40rem}
+ol.principles{list-style:none;padding:0;margin:14px 0;counter-reset:p;max-width:40rem}
+ol.principles li{counter-increment:p;padding:10px 0 10px 44px;position:relative;border-top:1px dotted var(--line)}
+ol.principles li:before{content:counter(p);position:absolute;left:0;top:6px;font:700 1.5rem var(--serif);color:var(--green)}
+ol.principles b{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px 36px}
+.two p{margin-bottom:16px}
+details{border:1px solid var(--line);border-radius:6px;margin:10px 0;max-width:40rem;background:#fff}
+summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"+";display:inline-block;width:1.2em;color:var(--green);font-weight:700}
+details[open] summary:before{content:"–"}
+details[open]{background:var(--soft)}
+details .ans{padding:0 16px 6px 36px}
+details .ans p{margin-bottom:10px}
+.q{border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;max-width:40rem}
+.q fieldset{border:0;margin:0;padding:0}.q legend{font-weight:600;margin-bottom:8px}
+.opt{display:block;padding:7px 10px;border:1px solid var(--line);border-radius:5px;margin:6px 0;cursor:pointer;max-width:40rem}
+.opt:hover{background:var(--soft)}.opt input{margin-right:8px}
+.fb{margin-top:8px;font-weight:600}.ok{color:#16724f}.no{color:#a14b06}
+.bar{height:6px;background:var(--soft);max-width:40rem;border-radius:9px;overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--green);transition:width .2s}
+button.btn{border:0;font:inherit;font-weight:600;cursor:pointer}
+button.btn.alt{background:#fff;color:var(--green);border:1px solid var(--green)}
+.small{font-size:.92rem;color:var(--muted)}
+.timer{height:8px;background:var(--soft);border-radius:9px;overflow:hidden;max-width:40rem;margin-bottom:8px}
+.timer span{display:block;height:100%;width:0;background:var(--green)}
+.qtext{font-weight:600;margin-bottom:10px}
+button.opt{width:100%;text-align:left;font:inherit;color:inherit;background:#fff}
+button.opt:disabled{cursor:default}button.opt:disabled:hover{background:#fff}
+.opt.right{border-color:#16724f;background:#e4f4ea!important}.opt.wrong{border-color:#a14b06;background:#fbeadb!important}
+.team li{margin:4px 0}
+.fill{background:var(--hl);padding:0 4px;border-radius:3px}
+ol.refs{padding-left:1.4rem;max-width:44rem;font-size:.97rem;line-height:1.7}
+ol.refs li{margin-bottom:9px;word-break:break-word}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.93rem}
+@media(max-width:700px){.row{grid-template-columns:1fr}.two{grid-template-columns:1fr}.nav{flex-direction:column;align-items:flex-start;gap:4px}.links{max-width:100%}.hero{padding-top:40px}}
+</style>
+</head>
+<body id="top">
+<header><nav class="nav" aria-label="เมนูหลัก">
+<a class="brand" href="#top">AI & Society</a>
+<div class="links"><a href="#pretest">ก่อนเรียน</a><a href="#intro">รู้จัก AI</a><a href="#laws">กฎหมาย</a><a href="#ethics">จริยธรรม</a><a href="#risks">ความเสี่ยง</a><a href="#responsible">แนวทางการใช้</a><a href="#cases">ตัวอย่างสถานการณ์</a><a href="#assessment">ทดสอบ</a><a href="#team">ผู้จัดทำ</a><a href="#refs">อ้างอิง</a></div>
+</nav></header>
+
+<main class="wrap">
+<div class="hero">
+<h1>การใช้ AI อย่างรู้เท่าทันและรับผิดชอบ</h1>
+<p class="sub">กฎหมายและจริยธรรมของปัญญาประดิษฐ์ที่ผู้เรียนควรทราบ ก่อนนำ AI ไปใช้ในการเรียน การสื่อสาร และการเผยแพร่เนื้อหา</p>
+<p class="tiny">Artificial Intelligence: Laws &amp; Ethics · โครงงานนักเรียนโรงเรียนทวีธาภิเศก</p>
+</div>
+
+<section id="pretest">
+<h2>แบบทดสอบก่อนเรียน</h2>
+<p>ขอเชิญทำแบบทดสอบก่อนเรียนก่อนศึกษาเนื้อหา เพื่อนำผลไปเปรียบเทียบกับแบบทดสอบหลังเรียน</p>
+<a class="btn formlink" data-form="pre" target="_blank" rel="noopener">ทำแบบทดสอบก่อนเรียน</a>
+</section>
+
+<section id="intro">
+<h2>AI คืออะไร</h2>
+<p>AI คือเทคโนโลยีที่ทำให้คอมพิวเตอร์ประมวลผลข้อมูล วิเคราะห์ เรียนรู้ และตัดสินใจในงานบางอย่างได้ใกล้เคียงมนุษย์ โดยอาศัยคณิตศาสตร์ อัลกอริทึม และข้อมูลจำนวนมาก</p>
+<dl>
+<dt>ANI (Artificial Narrow Intelligence)</dt><dd>AI ที่ทำงานเฉพาะอย่าง เช่น แนะนำวิดีโอ จำใบหน้า หรือตอบคำถาม AI ที่ใช้งานอยู่ในปัจจุบันส่วนใหญ่จัดอยู่ในกลุ่มนี้</dd>
+<dt>AGI (Artificial General Intelligence)</dt><dd>แนวคิดเรื่อง AI ที่เรียนรู้และทำงานได้หลากหลายใกล้เคียงมนุษย์ ยังเป็นเป้าหมายที่อยู่ระหว่างการพัฒนาและเป็นที่ถกเถียงในวงวิชาการ</dd>
+<dt>ASI (Artificial Superintelligence)</dt><dd>แนวคิดเรื่อง AI ที่เก่งกว่ามนุษย์ในหลายด้าน มักพูดถึงในฐานะความเป็นไปได้ในอนาคต</dd>
+<dt>Generative AI (ปัญญาประดิษฐ์เชิงกำเนิด)</dt><dd>AI ที่สร้างข้อความ ภาพ เสียง หรือวิดีโอใหม่จากคำสั่งของผู้ใช้ เช่น แชตบอตและโปรแกรมสร้างภาพ ข้อควรระวังคือ <mark>ผลลัพธ์อาจดูน่าเชื่อถือแต่คลาดเคลื่อนได้</mark></dd>
+</dl>
+<p style="margin-top:16px">ตัวอย่างการใช้งานในชีวิตประจำวัน ได้แก่ ระบบแนะนำเพลงและวิดีโอ แปลภาษา ผู้ช่วยสนทนา การจำภาพและเสียง และเครื่องมือช่วยเขียนหรือวาด</p>
+<div class="tip">AI เป็นเครื่องมือช่วยในการทำงาน แต่ผู้ใช้ยังต้องตรวจสอบผลลัพธ์และรับผิดชอบต่อการนำไปใช้</div>
+</section>
+
+<section id="laws">
+<h2>กฎหมายที่เกี่ยวข้อง</h2>
+<p>การใช้ AI อาจเกี่ยวข้องกับกฎหมายที่มีอยู่แล้วหลายฉบับ โดยมีตัวอย่างที่สำคัญ 3 ฉบับดังนี้</p>
+<div class="row"><div class="t">พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)<sup><a href="#ref1">[1]</a></sup></div>
+<div><p>คุ้มครองข้อมูลที่ทำให้ระบุตัวบุคคลได้ เช่น ชื่อ ที่อยู่ เบอร์โทรศัพท์ และรูปถ่าย โดยมีหลักเกณฑ์เกี่ยวกับการเก็บรวบรวม ใช้ และเปิดเผยข้อมูล</p><p><b>แนวปฏิบัติ:</b> ควรระมัดระวังในการนำข้อมูลของตนเองหรือผู้อื่นใส่ในระบบ AI และเคารพสิทธิของเจ้าของข้อมูล</p></div></div>
+<div class="row"><div class="t">พ.ร.บ.ลิขสิทธิ์ พ.ศ. 2537 และที่แก้ไขเพิ่มเติม<sup><a href="#ref2">[2]</a></sup></div>
+<div><p>คุ้มครองงานสร้างสรรค์ เช่น บทความ ภาพ เพลง และวิดีโอ โดยอัตโนมัติ ไม่จำเป็นต้องจดทะเบียน</p><p><b>แนวปฏิบัติ:</b> ก่อนนำงานของผู้อื่นไปใช้ ดัดแปลง หรือเผยแพร่ ควรตรวจสอบแหล่งที่มาและเงื่อนไขการใช้งาน</p></div></div>
+<div class="row"><div class="t">พ.ร.บ.ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ พ.ศ. 2550 และที่แก้ไขเพิ่มเติม<sup><a href="#ref3">[3]</a></sup></div>
+<div><p>เกี่ยวข้องกับความผิดบนระบบและข้อมูลคอมพิวเตอร์ เช่น ข้อมูลเท็จ การหลอกลวง และการนำภาพที่ตัดต่อไปเผยแพร่จนทำให้ผู้อื่นเสียหาย</p><p><b>แนวปฏิบัติ:</b> ตรวจสอบข้อมูลก่อนเผยแพร่ และไม่ใช้ AI เพื่อหลอกลวงหรือก่อความเสียหายแก่ผู้อื่น</p></div></div>
+<div class="note"><b>หมายเหตุ:</b> เนื้อหานี้เป็นสื่อการเรียนรู้ที่สรุปประเด็นเบื้องต้น ไม่ใช่คำปรึกษาทางกฎหมาย การพิจารณาว่าการกระทำใดผิดกฎหมายต้องพิจารณาจากข้อเท็จจริงเป็นรายกรณี</div>
+</section>
+
+<section id="ethics">
+<h2>จริยธรรมในการใช้ AI</h2>
+<p>จริยธรรม AI คือหลักการและแนวทางในการพัฒนาและใช้ AI อย่างเหมาะสม เป็นธรรม โปร่งใส ปลอดภัย และไม่ก่อความเสียหายแก่ผู้อื่น ประเทศไทยมีแนวปฏิบัติจริยธรรม AI ประกอบด้วย 6 หลักการ<sup><a href="#ref4">[4]</a></sup></p>
+<ol class="principles">
+<li><b>ความสามารถในการแข่งขันและการพัฒนาอย่างยั่งยืน</b>ใช้และพัฒนา AI เพื่อสร้างประโยชน์และสนับสนุนการพัฒนาที่ยั่งยืน</li>
+<li><b>ความสอดคล้องกับกฎหมาย จริยธรรม และมาตรฐานสากล</b>คำนึงถึงกฎหมาย หลักจริยธรรม และมาตรฐานสากล</li>
+<li><b>ความโปร่งใสและภาระความรับผิดชอบ</b>อธิบายได้ว่า AI ทำงานหรือถูกใช้อย่างไร และต้องรู้ว่าใครรับผิดชอบ</li>
+<li><b>ความมั่นคงปลอดภัยและความเป็นส่วนตัว</b>ลดความเสี่ยงที่ข้อมูลจะถูกเข้าถึงหรือนำไปใช้โดยไม่เหมาะสม</li>
+<li><b>ความเท่าเทียม หลากหลาย ครอบคลุม และเป็นธรรม</b>ไม่เลือกปฏิบัติ และให้ความสำคัญกับความหลากหลายของผู้คน</li>
+<li><b>ความน่าเชื่อถือ</b>ผลลัพธ์และการทำงานของ AI ต้องเชื่อถือได้ และเหมาะกับสถานการณ์ที่ใช้</li>
+</ol>
+<p>ในระดับสากล UNESCO ได้ออกข้อเสนอแนะว่าด้วยจริยธรรมของ AI เมื่อปี 2021 โดยเน้นการปกป้องสิทธิมนุษยชนและศักดิ์ศรีความเป็นมนุษย์ รวมถึงความเป็นธรรม ความโปร่งใส ความปลอดภัย ความเป็นส่วนตัว และความรับผิดชอบ<sup><a href="#ref5">[5]</a></sup></p>
+</section>
+
+<section id="risks">
+<h2>ความเสี่ยงที่ควรรู้</h2>
+<div class="two">
+<div><h3>ข้อมูลเท็จและข้อมูลคลาดเคลื่อน</h3><p>AI อาจให้คำตอบที่ดูน่าเชื่อถือแต่ไม่ถูกต้อง หากเผยแพร่ต่อโดยไม่ตรวจสอบ อาจทำให้ผู้อื่นเข้าใจผิดได้</p></div>
+<div><h3>ความเป็นส่วนตัว</h3><p>การป้อนข้อมูลส่วนบุคคลหรือข้อมูลลับโดยไม่ระมัดระวัง อาจกระทบสิทธิและความปลอดภัยของเจ้าของข้อมูล</p></div>
+<div><h3>ลิขสิทธิ์</h3><p>การนำงานของผู้อื่นมาใช้โดยไม่ตรวจสอบสิทธิหรือเงื่อนไข อาจเป็นการละเมิดลิขสิทธิ์</p></div>
+<div><h3>อคติของระบบ (Bias)</h3><p>ข้อมูลที่ใช้พัฒนาระบบหรือวิธีการออกแบบที่เอนเอียง อาจทำให้ผลลัพธ์ไม่เป็นธรรมต่อบุคคลบางกลุ่ม</p></div>
+<div><h3>Deepfake และการหลอกลวง</h3><p>ภาพหรือเสียงสังเคราะห์ที่สมจริงอาจถูกใช้แอบอ้างตัวตนหรือสร้างความเสียหายแก่ผู้อื่น</p></div>
+<div><h3>การพึ่งพา AI มากเกินไป</h3><p>การเชื่อผลลัพธ์โดยไม่ใช้วิจารณญาณ อาจทำให้ตรวจสอบน้อยลงและตัดสินใจผิดพลาดได้ง่ายขึ้น</p></div>
+</div>
+</section>
+
+<section id="responsible">
+<h2>แนวทางการใช้ AI อย่างรับผิดชอบ</h2>
+<p>ก่อนนำผลลัพธ์จาก AI ไปใช้หรือเผยแพร่ ควรพิจารณาตามแนวทางต่อไปนี้</p>
+<dl>
+<dt>ตรวจสอบ</dt><dd>เปรียบเทียบข้อมูลกับแหล่งที่เชื่อถือได้ โดยเฉพาะข้อมูลสำคัญหรือข้อมูลที่เปลี่ยนแปลงบ่อย</dd>
+<dt>ปกป้อง</dt><dd>หลีกเลี่ยงการป้อนชื่อ ที่อยู่ เบอร์โทรศัพท์ รูปถ่าย หรือข้อมูลลับของตนเองและผู้อื่นโดยไม่จำเป็น</dd>
+<dt>เคารพ</dt><dd>ตรวจสอบที่มา ใบอนุญาต และเงื่อนไขก่อนนำข้อความ ภาพ เพลง หรือวิดีโอของผู้อื่นไปใช้</dd>
+<dt>เปิดเผย</dt><dd>เมื่อเป็นเรื่องสำคัญหรือสถานศึกษากำหนด ควรแจ้งว่ามีการใช้ AI ช่วยในส่วนใด</dd>
+<dt>ไม่ก่อความเสียหาย</dt><dd>ไม่ใช้ AI เพื่อหลอกลวง ปลอมแปลง กลั่นแกล้ง หรือละเมิดสิทธิของผู้อื่น</dd>
+<dt>รับผิดชอบ</dt><dd>ผู้ใช้เป็นผู้ตัดสินใจนำไปใช้ จึง <mark>ไม่อาจอ้างว่า AI เป็นผู้กระทำแทนได้</mark></dd>
+</dl>
+</section>
+
+<section id="cases">
+<h2>ตัวอย่างสถานการณ์</h2>
+<p>ตัวอย่างสถานการณ์ 4 กรณี ขอให้ลองพิจารณาก่อน แล้วจึงเลือกดูแนวคิด</p>
+<details><summary>นำบทสนทนากลุ่มของห้องเรียนทั้งหมดให้ AI สรุปงาน</summary><div class="ans">
+<p>ในบทสนทนามีชื่อ เบอร์โทรศัพท์ และเรื่องส่วนตัวของเพื่อนหลายคนปนอยู่</p>
+<p>หากใช้เพื่อประโยชน์ส่วนตัวเท่านั้น PDPA มีข้อยกเว้นให้ อย่างไรก็ตาม ข้อมูลของเพื่อนจะถูกส่งเข้าสู่ระบบ AI จึงควรลบชื่อและเบอร์โทรศัพท์ออกก่อน และหากจะนำไปเผยแพร่ต่อ ต้องได้รับอนุญาตจากเจ้าของข้อมูล</p></div></details>
+<details><summary>ใช้ AI จัดทำรายงานพร้อมรายการอ้างอิง</summary><div class="ans">
+<p>AI อาจสร้างชื่อหนังสือหรือบทความที่ไม่มีอยู่จริงขึ้นมา โดยมีรูปแบบเหมือนของจริง</p>
+<p>ผู้ส่งงานต้องค้นหาแหล่งอ้างอิงแต่ละรายการเพื่อยืนยันก่อนนำไปใช้ หากไม่พบควรตัดออก เพราะผู้ส่งงานเป็นผู้รับผิดชอบเนื้อหา ไม่ใช่ AI</p></div></details>
+<details><summary>ให้ AI สร้างภาพตัวละครการ์ตูนที่มีชื่อเสียง เพื่อนำไปจำหน่ายเป็นสติกเกอร์</summary><div class="ans">
+<p>แม้ภาพจะถูกสร้างด้วย AI แต่ตัวละครยังเป็นงานที่มีเจ้าของลิขสิทธิ์</p>
+<p>การดัดแปลงและนำไปจำหน่ายโดยไม่ได้รับอนุญาต อาจเป็นการละเมิดลิขสิทธิ์ การใช้ AI ไม่ได้ทำให้พ้นจากความรับผิด</p></div></details>
+<details><summary>ตัดต่อใบหน้าของเพื่อนลงในคลิปตลก แล้วโพสต์ในกลุ่ม</summary><div class="ans">
+<p>แม้ผู้ทำจะมีเจตนาเพียงให้ขบขัน แต่หากภาพนั้นน่าจะทำให้ผู้อื่นเสียชื่อเสียง ถูกดูหมิ่น หรือได้รับความอับอาย อาจเข้าข่ายมาตรา 16 แห่ง พ.ร.บ.คอมพิวเตอร์ ซึ่งมีโทษจำคุกไม่เกิน 3 ปี หรือปรับไม่เกิน 200,000 บาท หรือทั้งจำทั้งปรับ<sup><a href="#ref3">[3]</a></sup> และอาจเป็นความผิดฐานหมิ่นประมาทตามประมวลกฎหมายอาญา<sup><a href="#ref6">[6]</a></sup></p>
+<p>ควรขออนุญาตเจ้าของใบหน้าก่อนเสมอ และไม่ควรเผยแพร่หากเจ้าตัวไม่ยินยอม</p></div></details>
+<div class="note">ทั้ง 4 กรณีเป็นตัวอย่างเพื่อการเรียนรู้ การพิจารณาความผิดจริงขึ้นอยู่กับข้อเท็จจริงของแต่ละกรณี</div>
+</section>
+
+<section id="assessment">
+<h2>ทดสอบความเข้าใจ</h2>
+<p>แบบทดสอบ 5 ข้อ ข้อละ 20 วินาที เมื่อตอบแล้วจะเฉลยทันที หากหมดเวลาจะข้ามไปข้อถัดไป คะแนนในส่วนนี้ไม่ถูกบันทึก</p>
+<div id="gStart"><button class="btn" id="startQuiz">เริ่มทำแบบทดสอบ</button></div>
+<div id="gPlay" hidden>
+<div class="timer" aria-hidden="true"><span id="timerBar"></span></div>
+<p class="small" id="gMeta"></p>
+<div class="q"><div class="qtext" id="gQ"></div><div id="gOpts"></div><div class="fb" id="gFb" aria-live="polite"></div></div>
+<button class="btn" id="gNext" hidden>ข้อถัดไป</button>
+</div>
+<div id="gEnd" hidden><p class="qtext" id="quizResult"></p><button class="btn" id="resetQuiz">เริ่มใหม่</button></div>
+
+<h2 style="margin-top:44px">แบบทดสอบหลังเรียน</h2>
+<p>เมื่อศึกษาเนื้อหาครบแล้ว ขอเชิญทำแบบทดสอบหลังเรียนผ่าน Google Form เพื่อใช้ประเมินผลของโครงงาน</p>
+<a class="btn formlink" data-form="post" target="_blank" rel="noopener">ทำแบบทดสอบหลังเรียน</a>
+</section>
+
+<section id="team">
+<h2>เกี่ยวกับโครงงาน</h2>
+<p><b>ชื่อโครงงาน:</b> การศึกษาและพัฒนาสื่อดิจิทัลบนเว็บไซต์เพื่อส่งเสริมการตระหนักรู้ด้านกฎหมายและจริยธรรมของปัญญาประดิษฐ์</p>
+<p class="small"><i>The Study and Development of a Web-Based Digital Media Platform to Promote Awareness of Legal and Ethical Issues in Artificial Intelligence</i></p>
+<h3 style="margin-top:24px">คณะผู้จัดทำ</h3>
+<ul class="team">
+<li>นายอัศวิน ประสารสุขลาภ ชั้นมัธยมศึกษาปีที่ 6/1 เลขที่ 27</li>
+<li>นายพระคุณ เพ็ชรทองคำ ชั้นมัธยมศึกษาปีที่ 6/1 เลขที่ 30</li>
+</ul>
+</section>
+
+<section id="refs">
+<h2>แหล่งอ้างอิง</h2>
+<ol class="refs">
+<li id="ref1">พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562. (2562, 27 พฤษภาคม). <i>ราชกิจจานุเบกษา</i>, เล่ม 136 ตอนที่ 69 ก.</li>
+<li id="ref2">พระราชบัญญัติลิขสิทธิ์ พ.ศ. 2537. (2537, 21 ธันวาคม). <i>ราชกิจจานุเบกษา</i>, เล่ม 111 ตอนที่ 59 ก. และพระราชบัญญัติลิขสิทธิ์ (ฉบับที่ 2) พ.ศ. 2558. (2558, 5 กุมภาพันธ์). <i>ราชกิจจานุเบกษา</i>, เล่ม 132 ตอนที่ 6 ก. สืบค้นจาก <a href="https://www.wipo.int/wipolex/en/legislation/details/15713" target="_blank" rel="noopener">WIPO Lex</a></li>
+<li id="ref3">พระราชบัญญัติว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ พ.ศ. 2550. (2550). <i>ราชกิจจานุเบกษา</i>, เล่ม 124 ตอนที่ 27 ก. และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2560 (มาตรา 16)</li>
+<li id="ref4">กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม. (2563). <i>Thailand AI Ethics Guideline</i> (แนวปฏิบัติจริยธรรมปัญญาประดิษฐ์ของประเทศไทย) [เอกสาร PDF]. สืบค้นเมื่อ 29 พฤศจิกายน 2569, จาก <a href="https://il.mahidol.ac.th/th/wp-content/uploads/2024/07/202012-thailand-ai-ethics-guideline-mdes.pdf" target="_blank" rel="noopener">il.mahidol.ac.th</a></li>
+<li id="ref5">UNESCO. (2021). <i>Recommendation on the Ethics of Artificial Intelligence</i>. สืบค้นเมื่อ 29 พฤศจิกายน 2569, จาก <a href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics" target="_blank" rel="noopener">unesco.org</a></li>
+<li id="ref6">พระราชบัญญัติให้ใช้ประมวลกฎหมายอาญา พ.ศ. 2499. (2499). มาตรา 326 และมาตรา 328 (ความผิดฐานหมิ่นประมาท)</li>
+</ol>
+<p class="small">ตัวบทกฎหมายอ่านฉบับเต็มได้ที่ <a href="https://ratchakitcha.soc.go.th" target="_blank" rel="noopener">ราชกิจจานุเบกษา</a> และ <a href="https://www.krisdika.go.th" target="_blank" rel="noopener">สำนักงานคณะกรรมการกฤษฎีกา</a></p>
+</section>
+</main>
+
+<footer><div class="wrap">โครงงานนักเรียน โรงเรียนทวีธาภิเศก · เนื้อหากฎหมายเป็นการสรุปเบื้องต้น ไม่ใช่คำปรึกษาทางกฎหมาย · <a href="#top">กลับขึ้นด้านบน</a></div></footer>
+
+<script>
+/* ===== ใส่ลิงก์ Google Form ตรงนี้ (ขึ้นต้นด้วย https://) ถ้ายังว่างอยู่ ปุ่มจะเป็นสีเทาและกดไม่ได้ ===== */
+const FORM_LINKS={
+  pre:"",   // แบบทดสอบก่อนเรียน
+  post:""   // แบบทดสอบหลังเรียน
+};
+document.querySelectorAll('.formlink').forEach(a=>{
+  const url=FORM_LINKS[a.dataset.form]||"";
+  if(url.startsWith("https://")){a.href=url;}
+  else{a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.classList.add('off');a.textContent+=' (ยังไม่เปิด)';}
+});
+
+const SECONDS=20;
+const questions=[
+{q:"ข้อใดอธิบายความหมายของ AI ได้เหมาะสมที่สุด?",a:["ระบบที่ทำงานได้เองโดยไม่ต้องใช้ข้อมูล","เทคโนโลยีที่ทำให้ระบบประมวลผล วิเคราะห์ เรียนรู้ หรือทำงานบางอย่างได้","โปรแกรมที่มีความคิดและความรู้สึกเหมือนมนุษย์ทุกประการ"],c:1,e:"AI คือเทคโนโลยีที่ทำให้ระบบทำงานบางประเภทได้ ไม่ได้หมายความว่ามีความรู้สึกเหมือนมนุษย์"},
+{q:"หากต้องการนำข้อมูลส่วนตัวของเพื่อนไปใส่ใน AI ควรคำนึงถึงเรื่องใดเป็นสำคัญ?",a:["ความเร็วของอินเทอร์เน็ต","การคุ้มครองข้อมูลส่วนบุคคลและสิทธิของเจ้าของข้อมูล","จำนวนคำในคำสั่ง"],c:1,e:"ข้อมูลของผู้อื่นต้องระมัดระวังเป็นพิเศษ ควรลบข้อมูลที่ระบุตัวตนก่อน หรือขออนุญาตเจ้าของข้อมูล"},
+{q:"หากจะนำภาพจากอินเทอร์เน็ตมาใช้ร่วมกับงาน AI ควรปฏิบัติอย่างไร?",a:["ใช้ได้เสมอ หากไม่ใส่ชื่อผู้สร้าง","ตรวจสอบแหล่งที่มา ลิขสิทธิ์ และเงื่อนไขการใช้งาน","ใช้ได้ หาก AI ช่วยแก้ไขภาพแล้ว"],c:1,e:"ต้องตรวจสอบสิทธิและเงื่อนไขของภาพก่อน การให้ AI แก้ไขภาพไม่ได้ทำให้ได้สิทธิเพิ่มขึ้น"},
+{q:"เหตุใดจึงควรตรวจสอบคำตอบจาก Generative AI?",a:["เพราะ AI อาจสร้างข้อมูลที่คลาดเคลื่อนหรือไม่ถูกต้อง","เพราะ AI ไม่สามารถสร้างข้อความได้","เพราะคำตอบจาก AI เป็นความลับเสมอ"],c:0,e:"คำตอบอาจดูน่าเชื่อถือแต่ผิดพลาดได้ จึงควรเปรียบเทียบกับแหล่งข้อมูลที่เชื่อถือได้"},
+{q:"ผู้ใดควรรับผิดชอบต่อเนื้อหาที่นำผลลัพธ์จาก AI ไปเผยแพร่?",a:["ระบบ AI เพียงฝ่ายเดียว","ผู้พัฒนา AI เพียงฝ่ายเดียว","ผู้ที่นำไปใช้ต้องรับผิดชอบด้วย"],c:2,e:"ผู้ใช้เป็นผู้ตัดสินใจเผยแพร่ จึงต้องรับผิดชอบต่อสิ่งที่ตนนำไปใช้"}
+];
+const $=id=>document.getElementById(id);
+let cur=0,score=0,timeouts=0,tick=null,locked=false;
+function show(id,on){$(id).hidden=!on;}
+function stopTimer(){clearInterval(tick);tick=null;}
+function startTimer(){
+  const bar=$('timerBar');bar.style.transition='none';bar.style.width='0%';void bar.offsetWidth;
+  bar.style.transition='width '+SECONDS+'s linear';bar.style.width='100%';
+  const end=Date.now()+SECONDS*1000;
+  tick=setInterval(()=>{const left=Math.ceil((end-Date.now())/1000);
+    if(left<=0){stopTimer();timeUp();return;}
+    $('gMeta').textContent=`ข้อ ${cur+1} จาก ${questions.length} · เหลือเวลา ${left} วินาที`;},200);
+  $('gMeta').textContent=`ข้อ ${cur+1} จาก ${questions.length} · เหลือเวลา ${SECONDS} วินาที`;
+}
+function showQuestion(){
+  locked=false;const q=questions[cur];
+  $('gQ').textContent=`${cur+1}. ${q.q}`;
+  $('gOpts').innerHTML=q.a.map((a,j)=>`<button type="button" class="opt" data-j="${j}">${a}</button>`).join('');
+  $('gFb').textContent='';$('gFb').className='fb';show('gNext',false);startTimer();
+}
+function lockOptions(chosen){
+  locked=true;const q=questions[cur];
+  document.querySelectorAll('#gOpts .opt').forEach(b=>{b.disabled=true;const j=+b.dataset.j;
+    if(j===q.c)b.classList.add('right');else if(j===chosen)b.classList.add('wrong');});
+}
+function answer(j){
+  if(locked)return;stopTimer();lockOptions(j);const q=questions[cur];
+  const bar=$('timerBar');bar.style.transition='none';bar.style.width=getComputedStyle(bar).width;
+  if(j===q.c){score++;$('gFb').textContent='ถูกต้อง '+q.e;$('gFb').className='fb ok';}
+  else{$('gFb').textContent='ยังไม่ถูกต้อง '+q.e;$('gFb').className='fb no';}
+  $('gNext').textContent=cur===questions.length-1?'ดูคะแนน':'ข้อถัดไป';show('gNext',true);
+}
+function timeUp(){
+  if(locked)return;lockOptions(-1);timeouts++;
+  $('gFb').textContent='หมดเวลา ข้ามไปข้อถัดไป';$('gFb').className='fb no';
+  setTimeout(next,1500);
+}
+function next(){
+  cur++;if(cur>=questions.length){finish();return;}showQuestion();
+}
+function finish(){
+  stopTimer();show('gPlay',false);show('gEnd',true);
+  $('quizResult').textContent=`คะแนนรวม ${score} จาก ${questions.length} ข้อ`+(timeouts?` (หมดเวลา ${timeouts} ข้อ)`:'');
+}
+function startQuiz(){cur=0;score=0;timeouts=0;show('gStart',false);show('gEnd',false);show('gPlay',true);showQuestion();}
+$('startQuiz').addEventListener('click',startQuiz);
+$('resetQuiz').addEventListener('click',startQuiz);
+$('gNext').addEventListener('click',next);
+$('gOpts').addEventListener('click',e=>{const b=e.target.closest('.opt');if(b)answer(+b.dataset.j);});
+</script>
+</body>
+</html>
