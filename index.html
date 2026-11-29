@@ -9,15 +9,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#243029;--muted:#5d6962;--green:#1c6a50;--line:#d8ddd6;--soft:#f0f3ee;--hl:#ffe98a;--note:#fff3d6;--serif:"Noto Serif Thai","Noto Serif",Georgia,serif;--sans:"Sarabun","Noto Sans Thai",Tahoma,sans-serif}
+:root{--ink:#1c2433;--muted:#59627a;--green:#1f3a5f;--gold:#b08d57;--line:#dde1e9;--soft:#f1f3f8;--hl:#f0e1b6;--note:#faf4e4;--serif:"Noto Serif Thai","Noto Serif",Georgia,serif;--sans:"Sarabun","Noto Sans Thai",Tahoma,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:#fff;color:var(--ink);font:1.08rem/1.85 var(--sans)}
+body{margin:0;color:var(--ink);font:1.08rem/1.85 var(--sans)}
 a{color:var(--green)}
 :focus-visible{outline:3px solid var(--green);outline-offset:2px}
 .wrap{max-width:860px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--gold)}
 .nav{max-width:1040px;margin:auto;padding:10px 22px;display:flex;gap:20px;align-items:center;justify-content:space-between}
 .brand{font:700 1.1rem var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
 .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
@@ -33,11 +33,12 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
 .btn.off{background:#c9d0c8;color:#4b554f;cursor:not-allowed}
 section{padding:46px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(1.55rem,3.2vw,2.1rem);margin-bottom:14px}
+h2:after{content:"";display:block;width:46px;height:2px;background:var(--gold);margin-top:10px}
 h3{font-size:1.12rem;margin-bottom:4px}
 p{margin:0 0 14px;max-width:40rem}
 mark{background:linear-gradient(transparent 52%,var(--hl) 52%);color:inherit}
 sup a{text-decoration:none;font-size:.8rem;padding:0 1px}
-.note{background:var(--note);border-left:4px solid #c98a1b;padding:12px 16px;margin:20px 0;max-width:40rem;border-radius:0 6px 6px 0}
+.note{background:var(--note);border-left:4px solid var(--gold);padding:12px 16px;margin:20px 0;max-width:40rem;border-radius:0 6px 6px 0}
 .tip{background:var(--soft);border-left:4px solid var(--green);padding:12px 16px;margin:20px 0;max-width:40rem;border-radius:0 6px 6px 0}
 .row{display:grid;grid-template-columns:230px 1fr;gap:6px 28px;padding:18px 0;border-top:1px dotted var(--line)}
 .row:first-of-type{border-top:0}
@@ -50,7 +51,7 @@ ol.principles li:before{content:counter(p);position:absolute;left:0;top:6px;font
 ol.principles b{display:block}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:6px 36px}
 .two p{margin-bottom:16px}
-details{border:1px solid var(--line);border-radius:6px;margin:10px 0;max-width:40rem;background:#fff}
+details{border:1px solid var(--line);border-radius:6px;margin:10px 0;max-width:40rem;background:rgba(255,255,255,.92)}
 summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary:before{content:"+";display:inline-block;width:1.2em;color:var(--green);font-weight:700}
@@ -67,6 +68,15 @@ details .ans p{margin-bottom:10px}
 .bar span{display:block;height:100%;width:0;background:var(--green);transition:width .2s}
 button.btn{border:0;font:inherit;font-weight:600;cursor:pointer}
 button.btn.alt{background:#fff;color:var(--green);border:1px solid var(--green)}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(160deg,#fdfdfe,#eef1f6 60%,#e6eaf2)}
+.bg .grid{position:absolute;inset:-80px;background-image:linear-gradient(rgba(31,58,95,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(31,58,95,.07) 1px,transparent 1px);background-size:80px 80px;background-position:var(--gx,0px) var(--gy,0px);transition:background-position 1.8s cubic-bezier(.22,.61,.36,1)}
+.bg .arcs b{position:absolute;border:1px solid rgba(176,141,87,.55);border-radius:50%;transition:transform 2s cubic-bezier(.22,.61,.36,1)}
+.bg .arcs b:nth-child(1){width:48vmax;height:48vmax;right:-14vmax;bottom:-16vmax;transform:scale(var(--k1,1))}
+.bg .arcs b:nth-child(2){width:36vmax;height:36vmax;right:-8vmax;bottom:-10vmax;transform:scale(var(--k2,1))}
+.bg .arcs b:nth-child(3){width:24vmax;height:24vmax;right:-2vmax;bottom:-4vmax;transform:scale(var(--k3,1))}
+.bg .sweep{position:absolute;top:-10%;bottom:-10%;left:0;width:42vw;opacity:0;transform:translateX(-60vw) skewX(-16deg);background:linear-gradient(90deg,transparent,rgba(176,141,87,.30),rgba(255,255,255,.55),transparent)}
+.bg .sweep.go{animation:sweep 2s cubic-bezier(.4,0,.2,1)}
+@keyframes sweep{0%{opacity:0;transform:translateX(-60vw) skewX(-16deg)}15%,85%{opacity:1}100%{opacity:0;transform:translateX(135vw) skewX(-16deg)}}
 .small{font-size:.92rem;color:var(--muted)}
 .timer{height:8px;background:var(--soft);border-radius:9px;overflow:hidden;max-width:40rem;margin-bottom:8px}
 .timer span{display:block;height:100%;width:0;background:var(--green)}
@@ -83,6 +93,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 </style>
 </head>
 <body id="top">
+<div class="bg" aria-hidden="true"><div class="grid"></div><div class="arcs"><b></b><b></b><b></b></div><div class="sweep"></div></div>
 <header><nav class="nav" aria-label="เมนูหลัก">
 <a class="brand" href="#top">AI & Society</a>
 <div class="links"><a href="#pretest">ก่อนเรียน</a><a href="#intro">รู้จัก AI</a><a href="#laws">กฎหมาย</a><a href="#ethics">จริยธรรม</a><a href="#risks">ความเสี่ยง</a><a href="#responsible">แนวทางการใช้</a><a href="#cases">ตัวอย่างสถานการณ์</a><a href="#assessment">ทดสอบ</a><a href="#team">ผู้จัดทำ</a><a href="#refs">อ้างอิง</a></div>
@@ -295,6 +306,19 @@ $('startQuiz').addEventListener('click',startQuiz);
 $('resetQuiz').addEventListener('click',startQuiz);
 $('gNext').addEventListener('click',next);
 $('gOpts').addEventListener('click',e=>{const b=e.target.closest('.opt');if(b)answer(+b.dataset.j);});
+
+
+/* พื้นหลังขยับเมื่อกด: ตารางเลื่อน วงโค้งทองขยายหด และมีแสงพาดผ่าน */
+(function(){
+  const bg=document.querySelector('.bg'),sw=bg.querySelector('.sweep');let n=0,last=0;
+  document.addEventListener('click',e=>{
+    if(!e.target.closest('a,button,summary,.opt'))return;
+    const now=Date.now();if(now-last<700)return;last=now;n++;
+    bg.style.setProperty('--gx',(n*60)+'px');bg.style.setProperty('--gy',(n*36)+'px');
+    const o=n%2;bg.style.setProperty('--k1',o?1.14:.94);bg.style.setProperty('--k2',o?.9:1.12);bg.style.setProperty('--k3',o?1.2:.92);
+    sw.classList.remove('go');void sw.offsetWidth;sw.classList.add('go');
+  });
+})();
 </script>
 </body>
 </html>
